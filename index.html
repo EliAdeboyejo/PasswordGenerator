@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Creator</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel=" icon" href="./Images/download (2).png">
+    <script src="./javascript.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="passwordCreotorContainer">
+            <nav>
+                <div class="leftCorner">
+                    <img src="./Images/golden_lock-removebg-preview.png" alt="" id="Image">
+
+                    <h3 id="Password">PASSORD CREATOR</h3>
+                </div>
+
+
+                <div class="rightCorner">
+                    <img src="./Images/twitter_logo-removebg-preview.png" alt="" width="40px" height="40px">
+                    <img src="./Images/History_icon-removebg-preview.png" alt="" width="40px" height="40px">
+                    <img src="./Images/settings_config-removebg-preview.png" alt="" width="40px" height="40px">
+                </div>
+            </nav>
+
+
+            <div class="secondContainer">
+                <div class="PasswordSuggester">
+                    <button id="PasswordSuggester"></button>
+                    <img src="./Images/clipboard-removebg-preview.png" alt="" id="clipboard">
+                </div>
+
+                <div class="PasswordLength">
+                    <div class="box">
+                        <h4 id="length">Password Length</h3>
+
+                    <button id="value">5</button>
+
+                    <button id="button-value">RESET</button>
+                    </div>
+
+                    <input type="range" id="range" min="1" max="8">
+                </div>
+
+
+
+                <div class="upperCase">
+                    <h3 id="Upper">UpperCase (A - Z)</h3>
+
+                    <input type="checkbox" id="checkbox1" class="checkbox1">
+                </div>
+
+
+                <div class="lower-case">
+                    <h3 id="Lower">LowerCase (a - z)</h3>
+
+                    <input type="checkbox" id="checkbox2" class="checkbox1">
+                </div>
+
+                <div class="symbol">
+                    <h3 id="symbol">Symbol (!@#$)</h3>
+
+                    <input type="checkbox" id="checkbox3" class="checkbox1">
+                </div>
+
+                <div class="number">
+                    <h3 id="number">Number (0 - 9)</h3>
+
+                    <input type="checkbox" id="checkbox4" class="checkbox1">
+                </div>
+
+                <div class="generate">
+                    <button type="submit" id="generate">Generate Password</button>
+                </div>
+            </div>
+
+            
+        </div>
+    </div>
+</body>
+</html>
+
+ 

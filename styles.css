@@ -1,0 +1,235 @@
+body{
+    background-image: linear-gradient(to right,  #0009DB, #000332);
+}
+
+.passwordCreotorContainer{ 
+    background-color: #232235;
+    width: 550px;
+    height: 550px;
+    border-radius: 20px;
+    position: relative;
+    margin: auto;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+.leftCorner{
+    display: flex;
+    justify-content: space-between;
+}
+
+#Image{
+    width: 60px;
+    height: 30px;
+    margin-top: 10px;
+}
+
+#Password{
+    color: rgb(0, 0, 0);
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+
+
+
+
+
+
+.secondContainer{
+    position: relative;
+    background-color: #1A192B;
+    margin: auto;
+    width: 500px;
+    height: 480px;
+    border-radius: 20px;
+}
+
+#PasswordSuggester{
+    margin-left: 20px;
+    width: 455px;
+    margin-top: 20px;
+    height: 40px;
+    border: solid rgb(0, 0, 0) 3px;
+    border-radius: 5px;
+    background-color: #141322;
+    text-align: left;
+    color: white;
+}
+
+#clipboard{
+    width: 50px;
+    height: 40px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.PasswordLength{
+   margin-left: 20px;
+    width: 450px;
+    margin-top: 20px;
+    height: 80px;
+    border: solid rgb(0, 0, 0) 3px;
+    background-color: #141322;
+    border-radius: 5px;
+}
+
+#length{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    top: 75px;
+    margin-left: 5px;
+}
+
+#value{
+    border-radius: 80%;
+    background-color: white;
+    color:  #1A192B;
+    border: none;
+    margin-left: 150px;
+    margin-top: 13px;
+}
+
+#button-value{
+    border-radius: 5px;
+    background-color: indigo;
+    border: none;
+    width: 100px;
+    height: 30px;
+    position: absolute;
+    margin-left: 160px;
+    margin-top: 5px;
+}
+
+#range{
+    margin-top: 20px;
+    width: 440px;
+}
+
+.upperCase{
+    margin-left: 20px;
+    width: 450px;
+    margin-top: 20px;
+    height: 40px;
+    border: solid rgb(0, 0, 0) 3px;
+    border-radius: 5px;
+    background-color: #141322;
+}
+
+#Upper{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    bottom: 235px;
+    margin-left: 5px;
+}
+
+.checkbox1{
+    margin-left: 420px;
+    width: 20px;
+    height: 20px;
+    background-color: indigo;
+    margin-top: 8px;
+}
+
+.checkbox2{
+    margin-left: 420px;
+    width: 20px;
+    height: 20px;
+    background-color: indigo;
+    margin-top: 8px;
+}
+
+.checkbox3{
+    margin-left: 420px;
+    width: 20px;
+    height: 20px;
+    background-color: indigo;
+    margin-top: 8px;
+}
+
+.checkbox4{
+    margin-left: 420px;
+    width: 20px;
+    height: 20px;
+    background-color: indigo;
+    margin-top: 8px;
+}
+
+.lower-case{
+    margin-left: 20px;
+    width: 450px;
+    margin-top: 20px;
+    height: 40px;
+    border: solid rgb(0, 0, 0) 3px;
+    border-radius: 5px;
+    background-color: #141322;
+}
+
+#Lower{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    bottom: 190px;
+    margin-left: 5px;
+    top: 250px;
+}
+
+.symbol{
+    margin-left: 20px;
+    width: 450px;
+    margin-top: 20px;
+    height: 40px;
+    border: solid rgb(0, 0, 0) 3px;
+    border-radius: 5px;
+    background-color: #141322;
+}
+
+#symbol{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    bottom: 190px;
+    margin-left: 5px;
+    top: 315px;
+}
+
+.number{
+    margin-left: 20px;
+    width: 450px;
+    margin-top: 20px;
+    height: 40px;
+    border: solid rgb(0, 0, 0) 3px;
+    border-radius: 5px;
+    background-color: #141322;
+}
+
+#number{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    bottom: 190px;
+    margin-left: 5px;
+    top: 380px;
+}
+
+
+
+#generate{
+    text-align: center;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 20px;
+    width: 450px;
+    margin-top: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: indigo;
+}
